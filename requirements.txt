@@ -1,14 +1,15 @@
 yfinance>=0.2.40
-pytz
+pytz>=2024.1
 scikit-learn>=1.5.0
 tensorflow-cpu>=2.20.0
+keras>=3.7.0
 streamlit>=1.54.0
 fastapi>=0.115
 pytest>=9.0.3
-pandas>=2.0
-numpy>=1.25
+pandas>=2.2.0
+numpy>=1.26.0
 httpx>=0.28
-plotly>=5.22
+plotly>=5.24.0
 dash>=2.18
 
 # Optional: LSTM detector requires PyTorch. Install separately per README, e.g.:
