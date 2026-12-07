@@ -63,7 +63,7 @@ The system powers both a command line monitor and an interactive Plotly Dash das
 2. **Install PyTorch CPU build** (once per environment):
 
    ```bash
-   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1+cpu
+   pip install --index-url https://download.pytorch.org/whl/cpu 'torch>=2.8.0'
    ```
 
 
