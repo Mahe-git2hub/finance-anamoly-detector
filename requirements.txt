@@ -1,15 +1,15 @@
-yfinance>=0.2.33
+yfinance>=0.2.40
 pytz
 scikit-learn>=1.5.0
 tensorflow-cpu>=2.20.0
 streamlit>=1.54.0
-fastapi>=0.111
+fastapi>=0.115
 pytest>=9.0.3
 pandas>=2.0
 numpy>=1.25
-httpx>=0.27
-plotly>=5.20
-dash>=2.17
+httpx>=0.28
+plotly>=5.22
+dash>=2.18
 
 # Optional: LSTM detector requires PyTorch. Install separately per README, e.g.:
-# pip install --index-url https://download.pytorch.org/whl/cpu torch>=2.5.1+cpu
+# pip install --index-url https://download.pytorch.org/whl/cpu 'torch>=2.6.0'
